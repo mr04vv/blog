@@ -38,12 +38,12 @@
     "remark-mdx-frontmatter": "5.2.0",
     "remark-parse": "11.0.0",
     "remark-rehype": "11.1.2",
-    "satori": "0.67.2"
+    "satori": "0.29.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261225.1",
+    "@cloudflare/workers-types": "5.20260804.1",
     "@hono/vite-cloudflare-pages": "0.4.3",
-    "@hono/vite-dev-server": "0.27.0",
+    "@hono/vite-dev-server": "0.26.1",
     "@textlint/textlint-plugin-markdown": "15.8.0",
     "@types/bun": "1.5.0",
     "@types/jsdom": "28.0.3",
