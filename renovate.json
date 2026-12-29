@@ -3,6 +3,7 @@
   "extends": ["config:recommended"],
   "dependencyDashboard": true,
   "timezone": "Asia/Tokyo",
+  "minimumReleaseAge": "5 days",
   "ignorePaths": [".github/**"],
   "separateMultipleMajor": true,
   "prConcurrentLimit": 0,
