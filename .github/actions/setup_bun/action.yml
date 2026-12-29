@@ -6,7 +6,7 @@ runs:
     - name: Setup bun environment
       uses: oven-sh/setup-bun@v1
       with:
-        bun-version: 1.2.2
+        bun-version: 1.4.4
 
     - name: Cache bun packages
       uses: actions/cache@v4
@@ -14,7 +14,7 @@ runs:
         cache-name: cache-bun-packages
       with:
         path: ~/.bun/install/cache
-        key: ${{ runner.os }}-${{ matrix.bun }}-bun-${{ hashFiles('**/bun.lockb') }}
+        key: ${{ runner.os }}-${{ matrix.bun }}-bun-${{ hashFiles('**/bun.lock') }}
         restore-keys: |
           ${{ runner.os }}-${{ matrix.bun }}-bun-
 
