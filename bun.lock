@@ -13,7 +13,7 @@
         "@tailwindcss/postcss": "4.3.5",
         "budoux": "0.11.0",
         "framer-motion": "15.0.3",
-        "hono": "5.0.5",
+        "hono": "5.0.6",
         "honox": "0.1.64",
         "jsdom": "31.3.0",
         "lodash": "4.18.1",
@@ -903,7 +903,7 @@
 
     "highlight.js": ["highlight.js@11.11.2", "", {}, "sha512-oaXMACAU0kzOMXBjWpNcX+vlwSBCIAiZ9BHa7gA15NOTtT2L/l8OSZDuqS2XppOhZBPJ7hm4o8ep2kyuip2uEQ=="],
 
-    "hono": ["hono@5.0.5", "", {}, "sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw=="],
+    "hono": ["hono@5.0.6", "", {}, "sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ=="],
 
     "honox": ["honox@0.1.64", "", { "dependencies": { "@babel/generator": "7.29.1", "@babel/parser": "7.29.3", "@babel/traverse": "7.29.0", "@babel/types": "7.29.0", "@hono/vite-dev-server": "^0.25.1", "jsonc-parser": "3.3.1", "precinct": "12.2.0" }, "optionalDependencies": { "@rollup/rollup-linux-x64-gnu": "^4.9.6" }, "peerDependencies": { "hono": ">=4.* || ^5.0.0-0" } }, "sha512-EbcXUouWTnxld3TK2u0bRwM6uW14xVzDUSPlbihy3TGHZPbRCrz5Xv6NXDN9KIL7GqAd6uZ5TVYHLFenqpsF5A=="],
 
