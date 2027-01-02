@@ -43,7 +43,7 @@
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261223.1",
     "@hono/vite-cloudflare-pages": "0.4.3",
-    "@hono/vite-dev-server": "0.26.1",
+    "@hono/vite-dev-server": "0.27.0",
     "@textlint/textlint-plugin-markdown": "15.8.0",
     "@types/bun": "1.5.0",
     "@types/jsdom": "30.0.0",
